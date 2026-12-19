@@ -1,0 +1,1 @@
+function e(e){e.closest(`.cover`)?.classList.add(`blank`),(e.closest(`picture`)??e).remove()}for(let t of document.querySelectorAll(`.cover img`))t.complete&&t.naturalWidth===0?e(t):t.addEventListener(`error`,()=>e(t),{once:!0});
