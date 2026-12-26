@@ -1,0 +1,1 @@
+import{r as e,t}from"./find.D0TatQBR.js";var n=document.getElementById(`maybe`),r=document.getElementById(`maybe-a`);e().then(e=>{let i=t(e,location.host,location.pathname);i&&(r.href=i.u,r.textContent=i.t,i.l===`ar`&&(r.lang=`ar`,r.dir=`rtl`),n.hidden=!1)}).catch(()=>{});
